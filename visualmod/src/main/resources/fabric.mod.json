@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "visualmod",
+  "version": "${version}",
+  "name": "VisualMod",
+  "description": "Косметический клиентский мод: China Hat, Jump Circle и другие визуальные эффекты.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.visualmod.VisualModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}
